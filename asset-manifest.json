@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/MyPortfolio/static/css/main.31d6cfe0.css",
-    "main.js": "/MyPortfolio/static/js/main.bd507841.js",
+    "main.js": "/MyPortfolio/static/js/main.70acd2b7.js",
     "static/js/453.96453769.chunk.js": "/MyPortfolio/static/js/453.96453769.chunk.js",
     "static/media/IMG_5300.webp": "/MyPortfolio/static/media/IMG_5300.40b9d34760f8f6771b8b.webp",
     "static/media/ggsizPhoto.webp": "/MyPortfolio/static/media/ggsizPhoto.23cdc91ad32ae50aa03f.webp",
@@ -9,11 +9,11 @@
     "static/media/napitki-iz-kofe-1-big.webp": "/MyPortfolio/static/media/napitki-iz-kofe-1-big.00e6a4d227bce5c8ab95.webp",
     "static/media/icons-sprite.svg": "/MyPortfolio/static/media/icons-sprite.c021befaf599d109288dc4fb4e385525.svg",
     "index.html": "/MyPortfolio/index.html",
-    "main.bd507841.js.map": "/MyPortfolio/static/js/main.bd507841.js.map",
+    "main.70acd2b7.js.map": "/MyPortfolio/static/js/main.70acd2b7.js.map",
     "453.96453769.chunk.js.map": "/MyPortfolio/static/js/453.96453769.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.31d6cfe0.css",
-    "static/js/main.bd507841.js"
+    "static/js/main.70acd2b7.js"
   ]
 }
